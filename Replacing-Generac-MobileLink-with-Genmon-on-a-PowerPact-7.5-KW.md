@@ -27,20 +27,16 @@ It makes sense to re-use the existing cable because it has shielded signal leads
 6. Remove the old MobileLink module and disconnect its 6-pin connector.
 
 Here is the old cable, showing the 8-pin controller connector (only two pins are used) and the 6-pin MobileLink connector. Note that the old cable has wire labels which are referenced in the diagrams below. Your version may be different. Not shown is the end going to the battery:
+
 ![IMG_0663](https://github.com/wtnh/genmon/assets/15315039/67c8b2ed-55a5-41ae-b4c6-4b5300427c89)
 
-
-7. Make sure you understand the existing wiring for the MobileLink before proceeding - you will be reusing the existing cable.
-
-[NB - If you want to make your own cable from scratch see ["Making a Cable" in the project wiki](https://github.com/jgyates/genmon/wiki/3.1--Making-a-Cable)]
+7. Make sure you understand the existing wiring for the MobileLink before proceeding - you will be reusing the existing cable. [NB - If you want to make your own cable from scratch see ["Making a Cable" in the project wiki](https://github.com/jgyates/genmon/wiki/3.1--Making-a-Cable)]
 
 <img width="546" alt="Generac existing" src="https://github.com/wtnh/genmon/assets/15315039/8235b8ed-65e1-4369-96ad-bc99f1b96ff7">
 
 8. For reference, here is the pinout for the PintSize.Me Molex connector:
 
-
 <img width="256" alt="pHat conn" src="https://github.com/wtnh/genmon/assets/15315039/baa57fc2-42a0-4208-882c-970c6e98ecc3">
-
 
 9. You are going to be cutting the wires going into the 6-pin Molex connector that was plugged into the MobileLink. You will need several items: wire cutters, wire strippers, a Molex-compatible crimping tool, a set of Molex Minifit Jr female pins (at least 7), and a Molex Minifit Jr male shell. A kit of Molex parts is [available here](https://www.amazon.com/gp/product/B07517JSZ3), or you can get them from sources like Mouser or Digikey.
 
@@ -51,7 +47,6 @@ Here is the old cable, showing the 8-pin controller connector (only two pins are
 <img width="510" alt="repinning" src="https://github.com/wtnh/genmon/assets/15315039/71f36af5-f62f-4b3c-a700-49b0786f3c3b">
 
 11. Note that as in other Genmon installations, the TX OUT from the controller goes to the RX IN on the Genmon, and the TX OUT from the Genmon goes to the RX IN on the controller. This is the "null modem" wiring used for RS232 connections.
-
 
 12. Here is an example of how to crimp on new pins, one at a time, and inserting them into the new shell:
 
