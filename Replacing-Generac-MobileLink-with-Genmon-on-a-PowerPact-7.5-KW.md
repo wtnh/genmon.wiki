@@ -23,7 +23,7 @@ It makes sense to re-use the existing cable because it has shielded signal leads
 
 ![IMG_0673](https://github.com/wtnh/genmon/assets/15315039/167af138-d895-4d8e-ba7a-e1aa885823b1)
 
-5. Remove the fuse on the controller front panel, turn off the circuit breaker, and disconnect the wires to the positive battery terminal.
+5. Press the off button on the control panel, remove the fuse on the controller front panel, turn off the circuit breaker, and disconnect the wires to the positive battery terminal.
 6. Remove the old MobileLink module and disconnect its 6-pin connector.
 
 Here is the old cable, showing the 8-pin controller connector (only two pins are used) and the 6-pin MobileLink connector. Note that the old cable has wire labels which are referenced in the diagrams below. Your version may be different. Not shown is the end going to the battery:
