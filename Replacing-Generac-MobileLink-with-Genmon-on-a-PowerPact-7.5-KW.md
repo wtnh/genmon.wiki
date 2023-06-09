@@ -42,25 +42,29 @@ Here is the old cable, showing the 8-pin controller connector (only two pins are
 
 ![IMG_0658](https://github.com/wtnh/genmon/assets/15315039/f5150c42-dedd-440c-9f37-5d4807c2295e)
 
-10. You will be re-pinning the wires from the old 6-pin connector and inserting them into the new 8-pin connector as follows:
+# Re-pinning the Cable
+
+1. You will be re-pinning the wires from the old 6-pin connector and inserting them into the new 8-pin connector as follows:
 
 <img width="510" alt="repinning" src="https://github.com/wtnh/genmon/assets/15315039/71f36af5-f62f-4b3c-a700-49b0786f3c3b">
 
-11. Note that as in other Genmon installations, the TX OUT from the controller goes to the RX IN on the Genmon, and the TX OUT from the Genmon goes to the RX IN on the controller. This is the "null modem" wiring used for RS232 connections.
+2. Note that as in other Genmon installations, the TX OUT from the controller goes to the RX IN on the Genmon, and the TX OUT from the Genmon goes to the RX IN on the controller. This is the "null modem" wiring used for RS232 connections.
 
-12. Here is an example of how to crimp on new pins, one at a time, and inserting them into the new shell:
+3. Here is an example of how to crimp on new pins, one at a time, and inserting them into the new shell:
 
 ![IMG_0671](https://github.com/wtnh/genmon/assets/15315039/ab023b31-1adb-47e0-bbd2-2f6f4965b837)
 
-13. Once the new connector is wired in, verify the connections one more time for correctness. Plug in the Pi/Hat combo, ensuring it does not touch any metal, reconnect the battery + terminal, turn on the circuit breaker, and reinstall the panel fuse. The LED on the Pi should light up and the Pi should boot. Verify that the software is running with a browser. If you have connected the serial signals correctly, you should see data coming from the controller, such as battery voltage and utility voltage. After letting it run for a while, check the monitor tab in the web UI and verify that you are not seeing CRC errors in the Communication Stats section.
+4. Once the new connector is wired in, verify the connections one more time for correctness. Plug in the Pi/Hat combo, ensuring it does not touch any metal, reconnect the battery + terminal, turn on the circuit breaker, and reinstall the panel fuse. The LED on the Pi should light up and the Pi should boot. Verify that the software is running with a browser. If you have connected the serial signals correctly, you should see data coming from the controller, such as battery voltage and utility voltage. After letting it run for a while, check the monitor tab in the web UI and verify that you are not seeing CRC errors in the Communication Stats section.
 
-14. If you are using a Pi Zero W, it is recommended that it is installed outside of the generator enclosure due to its limited antenna range. Here is an example of a watertight enclosure mounted on the outside using the same mounting hole as the old MobileLink. This uses the old conduit fitting supplied with the MobileLink, along with a 1" nut on the inside of the case, along with rubber washers between the enclosure and the generator. This example case was obtained [here](https://www.amazon.com/gp/product/B07KXRW62F?th=1).
+# Finishing Up
+
+1. If you are using a Pi Zero W, it is recommended that it is installed outside of the generator enclosure due to its limited antenna range. Here is an example of a watertight enclosure mounted on the outside using the same mounting hole as the old MobileLink. This uses the old conduit fitting supplied with the MobileLink, along with a 1" nut on the inside of the case, along with rubber washers between the enclosure and the generator. This example case was obtained [here](https://www.amazon.com/gp/product/B07KXRW62F?th=1).
 
 ![IMG_0677](https://github.com/wtnh/genmon/assets/15315039/1ddf356f-3568-4745-9a17-19c946c768a0)
 
-15. There are several examples of alternative mounting schemes and external antennas (using wifi dongles) on the [issues page](https://github.com/jgyates/genmon/issues) of the project GitHub.
+2. There are several examples of alternative mounting schemes and external antennas (using wifi dongles) on the [issues page](https://github.com/jgyates/genmon/issues) of the project GitHub.
 
-16. If you need to boost the wifi signal due to the distance to your router, this tp-link repeater is one example that has been used successfully:
+3. If you need to boost the wifi signal due to the distance to your router, this tp-link repeater is one example that has been used successfully:
 
 ![IMG_0676](https://github.com/wtnh/genmon/assets/15315039/6aef7404-ebe8-4c52-addf-ec07fae64e72)
 
