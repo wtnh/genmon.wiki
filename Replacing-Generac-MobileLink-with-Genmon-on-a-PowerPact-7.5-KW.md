@@ -1,5 +1,6 @@
 # Overview
 Generac supplied a MobileLink cellular modem for remote monitoring of many of its generator models. The original MobileLink module was obsoleted by the sunsetting of 2G networks starting in 2022. As of this writing, Generac has not offered an alternative to MobileLink for the PaowerPact 7.5 KW models. This makes Genmon an attractive alternative. This wiki entry documents the steps to retrofit the MobleLink with a Genmon setup using the existing cable.
+It makes sense to re-use the existing cable because it has shielded signal leads for noise immunity and a separate cable for the battery connections, including an inline fuse for circuit protection.
 
 # Initial Steps
 1. Verify that the PowerPact has a compatible controller - the panel should resemble this:
