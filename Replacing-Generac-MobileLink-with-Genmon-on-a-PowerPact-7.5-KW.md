@@ -50,7 +50,7 @@ Here is the old cable, showing the 8-pin controller connector (only two pins are
 
 2. Note that as in other Genmon installations, the TX OUT from the controller goes to the RX IN on the Genmon, and the TX OUT from the Genmon goes to the RX IN on the controller. This is the "null modem" wiring used for RS232 connections.
 
-3. Here is an example of how to crimp on new pins, one at a time, and inserting them into the new shell:
+3. Here is an example of how to crimp on new pins, one at a time, and insert them into the new shell:
 
 ![IMG_0671](https://github.com/wtnh/genmon/assets/15315039/ab023b31-1adb-47e0-bbd2-2f6f4965b837)
 
