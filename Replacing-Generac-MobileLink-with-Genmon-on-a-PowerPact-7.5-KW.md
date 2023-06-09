@@ -12,7 +12,7 @@ It makes sense to re-use the existing cable because it has shielded signal leads
 
 2. Gain access to the battery compartment by removing the two screws holding the metal partition in place.
 3. Verify that there is an 8-pin Molex Minifit Jr connector on the underside of the controller where the cable from the MobileLink plugs in. This will ensure the rest of the procedure has a good chance of success.
-4. If you have not already done so, obtain a Raspberry Pi and a Hat module from the [PintSize.Me store](https://pintsize.me/store/ols/products/generator-hat/v/ZGI-Gc). Install the Genmon software according to the [https://github.com/jgyates/genmon/wiki/3.3--Setup-genmon-software](https://github.com/jgyates/genmon/wiki/3.3--Setup-genmon-software). This example uses a Pi Zero W (built-in Wifi) and the PintSize.Me pHat:
+4. If you have not already done so, obtain a Raspberry Pi and a Hat module from the [PintSize.Me store](https://pintsize.me/store/ols/products/generator-hat/v/ZGI-Gc). Install the Genmon software according to the [setup instructions in the wiki](https://github.com/jgyates/genmon/wiki/3.3--Setup-genmon-software). This example uses a Pi Zero W (built-in Wifi) and the PintSize.Me pHat:
 
 ![IMG_0673](https://github.com/wtnh/genmon/assets/15315039/167af138-d895-4d8e-ba7a-e1aa885823b1)
 
