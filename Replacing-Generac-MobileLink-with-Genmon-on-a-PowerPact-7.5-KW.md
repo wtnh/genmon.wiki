@@ -38,7 +38,7 @@ Here is the old cable, showing the 8-pin controller connector (only two pins are
 
 <img width="256" alt="pHat conn" src="https://github.com/wtnh/genmon/assets/15315039/baa57fc2-42a0-4208-882c-970c6e98ecc3">
 
-9. You are going to be cutting the wires going into the 6-pin Molex connector that was plugged into the MobileLink. You will need several items: wire cutters, wire strippers, a Molex-compatible crimping tool, a set of Molex Minifit Jr female pins (at least 7), and a Molex Minifit Jr male shell. A kit of Molex parts is [available here](https://www.amazon.com/gp/product/B07517JSZ3), or you can get them from sources like Mouser or Digikey.
+9. You are going to be cutting the wires going into the 6-pin Molex connector that was plugged into the MobileLink. You will need several items: wire cutters, wire strippers, a Molex-compatible crimping tool, a set of Molex Minifit Jr female pins (at least 5), and a Molex Minifit Jr male shell. A kit of Molex parts is [available here](https://www.amazon.com/gp/product/B07517JSZ3), or you can get them from sources like Mouser or Digikey.
 
 ![IMG_0658](https://github.com/wtnh/genmon/assets/15315039/f5150c42-dedd-440c-9f37-5d4807c2295e)
 
